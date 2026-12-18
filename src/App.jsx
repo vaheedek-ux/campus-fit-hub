@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Activity, ArrowUpRight, Bell, CalendarDays, Check, ChevronDown, ChevronRight,
   CircleHelp, Clock3, Dumbbell, Flame, Footprints, GlassWater, LogOut, Menu,
